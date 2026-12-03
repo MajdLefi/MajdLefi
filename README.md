@@ -10,8 +10,6 @@ Building web & mobile products end-to-end — from Nest.js/PostgreSQL backends t
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/majdlefi)
 [![Email](https://img.shields.io/badge/Email-majd.lefi%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:majd.lefi@gmail.com)
 
-📍 Tunis, Tunisia · 📞 +216 51 80 08 38
-
 </div>
 
 ---
